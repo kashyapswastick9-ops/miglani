@@ -22,8 +22,8 @@ export default function ApologyPage() {
         aria-hidden="true"
         style={{
           background: `
-            radial-gradient(ellipse at 30% 20%, rgba(190, 210, 255, 0.25) 0%, transparent 50%),
-            radial-gradient(ellipse at 70% 80%, rgba(230, 200, 230, 0.18) 0%, transparent 50%)
+            radial-gradient(ellipse at 30% 20%, rgba(255, 190, 210, 0.25) 0%, transparent 50%),
+            radial-gradient(ellipse at 70% 80%, rgba(255, 230, 240, 0.18) 0%, transparent 50%)
           `,
         }}
       />
@@ -36,8 +36,8 @@ export default function ApologyPage() {
           style={{ animationDelay: '0.2s', animationFillMode: 'both' }}
         >
           Dear{' '}
-          <span className="text-blue-400">Dora</span>,{' '}
-          <span className="inline-block">💙</span>
+          <span className="text-pink-400">Dora</span>,{' '}
+          <span className="inline-block">💖</span>
         </h1>
 
         {/* Message */}

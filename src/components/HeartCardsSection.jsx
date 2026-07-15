@@ -4,20 +4,20 @@ const cards = [
   {
     title: 'Your smile',
     text: 'Your smile means more to me than you probably realize, and I never want to be the reason it disappears.',
-    accent: 'from-blue-50/80 to-indigo-50/60',
-    border: 'border-blue-100/50',
+    accent: 'from-pink-50/80 to-rose-50/60',
+    border: 'border-pink-100/50',
   },
   {
     title: 'You matter',
     text: 'I never want my mistakes to make you question how special and important you are to me.',
-    accent: 'from-purple-50/60 to-blue-50/70',
-    border: 'border-purple-100/40',
+    accent: 'from-fuchsia-50/60 to-pink-50/70',
+    border: 'border-fuchsia-100/40',
   },
   {
     title: 'If I could go back...',
     text: 'If I could go back and handle things differently, I would.',
-    accent: 'from-indigo-50/60 to-purple-50/50',
-    border: 'border-indigo-100/40',
+    accent: 'from-rose-50/60 to-fuchsia-50/50',
+    border: 'border-rose-100/40',
   },
 ]
 
@@ -34,18 +34,18 @@ function HeartCard({ title, text, accent, border, delay = 0 }) {
       className={`
         group relative rounded-2xl border bg-gradient-to-br
         px-7 py-8 sm:px-9 sm:py-10
-        shadow-lg shadow-blue-50/40
+        shadow-lg shadow-pink-50/40
         transition-all duration-[900ms] ease-out
-        hover:shadow-xl hover:shadow-blue-100/40 hover:-translate-y-1
+        hover:shadow-xl hover:shadow-pink-100/40 hover:-translate-y-1
         ${accent} ${border}
         ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}
       `}
       style={{ transitionDelay: isVisible ? '0s' : `${delay}s` }}
     >
       {/* Decorative tiny hearts — top-right corner */}
-      <div className="pointer-events-none absolute top-4 right-5 flex gap-1 text-[11px] text-blue-200/60 select-none" aria-hidden="true">
-        <span>💙</span>
-        <span className="mt-1 text-[9px]">💙</span>
+      <div className="pointer-events-none absolute top-4 right-5 flex gap-1 text-[11px] text-pink-300/60 select-none" aria-hidden="true">
+        <span>💖</span>
+        <span className="mt-1 text-[9px]">💖</span>
       </div>
 
       {/* Title */}
@@ -60,7 +60,7 @@ function HeartCard({ title, text, accent, border, delay = 0 }) {
 
       {/* Bottom decorative dot */}
       <div className="mt-6 flex justify-center">
-        <span className="inline-block h-1 w-1 rounded-full bg-blue-200/50" />
+        <span className="inline-block h-1 w-1 rounded-full bg-pink-300/50" />
       </div>
     </div>
   )

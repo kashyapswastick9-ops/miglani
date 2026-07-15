@@ -5,37 +5,37 @@ import useScrollReveal from '../hooks/useScrollReveal'
 const photos = [
   {
     id: 1,
-    url: 'https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=800&q=80',
-    caption: 'My favourite smile 💙',
+    url: '/dora1.jpg',
+    caption: 'My favourite smile 💖',
     rotation: '-rotate-2',
   },
   {
     id: 2,
-    url: 'https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=800&q=80',
+    url: '/dora2.jpg',
     caption: '',
     rotation: 'rotate-1',
   },
   {
     id: 3,
-    url: 'https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=80',
+    url: '/dora3.jpg',
     caption: 'A moment worth keeping.',
     rotation: 'rotate-2',
   },
   {
     id: 4,
-    url: 'https://images.unsplash.com/photo-1494774157365-9e04c6720e47?auto=format&fit=crop&w=800&q=80',
+    url: '/dora4.jpg',
     caption: 'You, being you.',
     rotation: '-rotate-1',
   },
   {
     id: 5,
-    url: 'https://images.unsplash.com/photo-1518599904199-0ca897819ddb?auto=format&fit=crop&w=800&q=80',
+    url: '/dora5.jpg',
     caption: 'Some memories stay close to the heart.',
     rotation: 'rotate-3',
   },
   {
     id: 6,
-    url: 'https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=800&q=80',
+    url: '/dora1.jpg',
     caption: '',
     rotation: '-rotate-2',
   },
@@ -61,9 +61,9 @@ function Polaroid({ photo, index }) {
       <div
         className={`
           group relative rounded-xl border border-white/60 bg-white/95
-          p-3 pb-14 shadow-lg shadow-blue-900/5
-          transition-transform duration-500 ease-out 
-          hover:z-10 hover:scale-[1.03] hover:shadow-xl hover:shadow-blue-900/10
+          p-3 pb-14 shadow-lg shadow-rose-900/5
+          transition-all duration-500 ease-out 
+          hover:z-10 hover:-translate-y-2 hover:shadow-xl hover:shadow-rose-900/10
           ${photo.rotation}
           sm:p-4 sm:pb-16
         `}
@@ -105,7 +105,7 @@ export default function PhotoGallery() {
         `}
       >
         Some smiles I could never forget...{' '}
-        <span className="text-blue-400">💙</span>
+        <span className="text-pink-400">💖</span>
       </h2>
 
       {/* Masonry layout */}

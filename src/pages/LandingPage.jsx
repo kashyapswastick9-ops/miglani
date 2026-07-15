@@ -31,7 +31,7 @@ export default function LandingPage({ onHeartClick, isTransitioning }) {
         className="pointer-events-none absolute inset-0 z-0"
         style={{
           background:
-            'radial-gradient(ellipse at 50% 40%, rgba(190, 210, 255, 0.35) 0%, transparent 70%)',
+            'radial-gradient(ellipse at 50% 40%, rgba(255, 200, 220, 0.35) 0%, transparent 70%)',
         }}
       />
 
@@ -48,7 +48,7 @@ export default function LandingPage({ onHeartClick, isTransitioning }) {
           style={!isTransitioning ? { animationDelay: '0.3s', animationFillMode: 'both' } : {}}
         >
           I made something for you,{' '}
-          <span className="text-blue-400">Dora</span>
+          <span className="text-pink-400">Dora</span>
           <span className="animate-text-shimmer inline-block">...</span>
         </h1>
 

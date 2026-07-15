@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import useScrollReveal from '../hooks/useScrollReveal'
 
 /**
@@ -7,6 +8,7 @@ import useScrollReveal from '../hooks/useScrollReveal'
  */
 export default function FinalSection() {
   const [ref, isVisible] = useScrollReveal(0.2)
+  const [showYay, setShowYay] = useState(false)
 
   return (
     <section
@@ -30,12 +32,12 @@ export default function FinalSection() {
         >
           <defs>
             <linearGradient id="finalHeartGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stopColor="#93b5ff" />
-              <stop offset="50%" stopColor="#6c9cff" />
-              <stop offset="100%" stopColor="#5a85e6" />
+              <stop offset="0%" stopColor="#ff93c2" />
+              <stop offset="50%" stopColor="#ff6c9c" />
+              <stop offset="100%" stopColor="#e65a85" />
             </linearGradient>
             <filter id="finalHeartShadow">
-              <feDropShadow dx="0" dy="6" stdDeviation="8" floodColor="#6c9cff" floodOpacity="0.4" />
+              <feDropShadow dx="0" dy="6" stdDeviation="8" floodColor="#ff6c9c" floodOpacity="0.4" />
             </filter>
           </defs>
           <path
@@ -52,7 +54,7 @@ export default function FinalSection() {
 
       {/* Sincere final message & signature */}
       <h2 className="mb-4 font-script text-4xl font-semibold leading-relaxed text-slate-600/90 sm:text-5xl md:text-6xl">
-        I'm sorry, <span className="text-blue-400">Dora</span>. Truly. 💙
+        I'm sorry, <span className="text-pink-400">Dora</span>. Truly. 💖
       </h2>
       <p className="mb-14 font-script text-2xl text-slate-500/80 sm:text-3xl">
         — Swastick
@@ -60,13 +62,30 @@ export default function FinalSection() {
 
       {/* Response Buttons */}
       <div className="flex flex-col gap-4 sm:flex-row sm:gap-6">
-        <button className="rounded-full bg-blue-400/90 px-8 py-3.5 font-sans text-lg font-medium tracking-wide text-white shadow-lg shadow-blue-400/30 transition-all duration-300 hover:scale-105 hover:bg-blue-500 hover:shadow-blue-400/50">
-          I forgive you 💙
+        <button 
+          onClick={() => setShowYay(true)}
+          className="rounded-full bg-pink-400/90 px-8 py-3.5 font-sans text-lg font-medium tracking-wide text-white shadow-lg shadow-pink-400/30 transition-all duration-300 hover:scale-105 hover:bg-pink-500 hover:shadow-pink-400/50"
+        >
+          I forgive you 💖
         </button>
-        <button className="rounded-full border border-blue-200 bg-white/80 px-8 py-3.5 font-sans text-lg font-medium tracking-wide text-slate-500 shadow-md backdrop-blur-sm transition-all duration-300 hover:scale-105 hover:bg-blue-50 hover:text-blue-500 hover:shadow-lg">
+        <button className="rounded-full border border-pink-200 bg-white/80 px-8 py-3.5 font-sans text-lg font-medium tracking-wide text-slate-500 shadow-md backdrop-blur-sm transition-all duration-300 hover:scale-105 hover:bg-pink-50 hover:text-pink-500 hover:shadow-lg">
           I need more time
         </button>
       </div>
+
+      {/* Yay Sticker Overlay */}
+      {showYay && (
+        <div 
+          className="fixed inset-0 z-50 flex items-center justify-center bg-white/60 backdrop-blur-sm animate-fade-in" 
+          onClick={() => setShowYay(false)}
+        >
+          <img 
+            src="/yay-sticker.png" 
+            alt="Yay!" 
+            className="w-64 sm:w-80 h-auto drop-shadow-2xl animate-scroll-bounce transition-transform duration-300" 
+          />
+        </div>
+      )}
     </section>
   )
 }

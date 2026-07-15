@@ -7,7 +7,7 @@ import { useMemo } from 'react'
  */
 export default function HeartBurst() {
   const hearts = useMemo(() => {
-    const colors = ['💙', '🤍', '💙', '🤍', '💙', '💙', '🤍', '💙', '💙', '🤍', '💙', '🤍']
+    const colors = ['💖', '🤍', '💖', '🤍', '💖', '💖', '🤍', '💖', '💖', '🤍', '💖', '🤍']
     return colors.map((emoji, i) => {
       const angle = (i / colors.length) * 360
       const distance = 60 + Math.random() * 80     // 60–140px outward

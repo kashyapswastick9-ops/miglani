@@ -23,7 +23,7 @@ export default function ApologyLetter() {
   return (
     <section className="relative z-10 flex justify-center px-4 pb-32 pt-12 sm:px-6">
       {/* Glassmorphic card */}
-      <div className="w-full max-w-2xl rounded-3xl border border-white/50 bg-white/45 px-8 py-12 shadow-xl shadow-blue-100/30 backdrop-blur-xl sm:px-12 sm:py-16 md:px-16">
+      <div className="w-full max-w-2xl rounded-3xl border border-white/50 bg-white/45 px-8 py-12 shadow-xl shadow-pink-100/30 backdrop-blur-xl sm:px-12 sm:py-16 md:px-16">
 
         {/* Section heading */}
         <h2
@@ -53,12 +53,18 @@ export default function ApologyLetter() {
             </RevealParagraph>
           ))}
 
+          <RevealParagraph delay={0.07 * paragraphs.length}>
+            <p className="font-sans text-lg leading-relaxed text-slate-700/80 sm:text-xl">
+              Just give me last chance, last wala pakka. I need U please sach mein.
+            </p>
+          </RevealParagraph>
+
           {/* Closing — sign-off with name & heart */}
           <RevealParagraph delay={0.08 * paragraphs.length}>
-            <div className="mt-6 pt-4 border-t border-blue-100/40">
+            <div className="mt-6 pt-4 border-t border-pink-100/40">
               <p className="italic text-slate-500/80">With all my heart,</p>
-              <p className="mt-2 font-script text-xl font-semibold text-blue-400 sm:text-2xl">
-                Swastick 💙
+              <p className="mt-2 font-script text-xl font-semibold text-pink-400 sm:text-2xl">
+                Swastick 💖
               </p>
             </div>
           </RevealParagraph>

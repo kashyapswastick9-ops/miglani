@@ -5,11 +5,11 @@
 export default function ScrollArrow() {
   return (
     <div className="mt-14 flex flex-col items-center gap-2 animate-fade-in" style={{ animationDelay: '1.6s', animationFillMode: 'both' }}>
-      <span className="text-sm font-sans tracking-widest text-blue-300/70 uppercase">
+      <span className="text-sm font-sans tracking-widest text-pink-300/70 uppercase">
         scroll
       </span>
       <svg
-        className="w-6 h-6 text-blue-300/60 animate-scroll-bounce"
+        className="w-6 h-6 text-pink-300/60 animate-scroll-bounce"
         fill="none"
         viewBox="0 0 24 24"
         stroke="currentColor"

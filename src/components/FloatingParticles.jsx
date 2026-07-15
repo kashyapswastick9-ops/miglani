@@ -21,22 +21,26 @@ export default function FloatingParticles({ count = 18 }) {
 
   return (
     <div className="pointer-events-none fixed inset-0 z-0 overflow-hidden" aria-hidden="true">
-      {particles.map((p) => (
-        <span
-          key={p.id}
-          className="absolute animate-float-up"
-          style={{
-            left: `${p.left}%`,
-            bottom: '-20px',
-            fontSize: `${p.size}px`,
-            opacity: p.opacity,
-            '--duration': `${p.duration}s`,
-            '--delay': `${p.delay}s`,
-          }}
-        >
-          {p.isHeart ? '💙' : '·'}
-        </span>
-      ))}
+      {particles.map((p) => {
+        const emojis = ['💖', '🌸', '✨', '🤍', '🎀'];
+        const emoji = emojis[p.id % emojis.length];
+        return (
+          <span
+            key={p.id}
+            className="absolute animate-float-up"
+            style={{
+              left: `${p.left}%`,
+              bottom: '-20px',
+              fontSize: `${p.size}px`,
+              opacity: p.opacity,
+              '--duration': `${p.duration}s`,
+              '--delay': `${p.delay}s`,
+            }}
+          >
+            {p.isHeart ? '💖' : emoji}
+          </span>
+        );
+      })}
     </div>
   )
 }

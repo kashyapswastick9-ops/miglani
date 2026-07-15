@@ -32,12 +32,12 @@ export default function HeartButton({ onClick, expanding = false }) {
       >
         <defs>
           <linearGradient id="heartGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#93b5ff" />
-            <stop offset="50%" stopColor="#6c9cff" />
-            <stop offset="100%" stopColor="#5a85e6" />
+            <stop offset="0%" stopColor="#ff93c2" />
+            <stop offset="50%" stopColor="#ff6c9c" />
+            <stop offset="100%" stopColor="#e65a85" />
           </linearGradient>
           <filter id="heartShadow">
-            <feDropShadow dx="0" dy="4" stdDeviation="6" floodColor="#6c9cff" floodOpacity="0.35" />
+            <feDropShadow dx="0" dy="4" stdDeviation="6" floodColor="#ff6c9c" floodOpacity="0.35" />
           </filter>
         </defs>
         <path
@@ -55,7 +55,7 @@ export default function HeartButton({ onClick, expanding = false }) {
       <span
         className={`
           relative z-10 mt-4 text-base sm:text-lg font-sans tracking-wide
-          text-blue-400/90 group-hover:text-blue-300
+          text-pink-400/90 group-hover:text-pink-300
           transition-all duration-500
           ${expanding ? 'opacity-0 translate-y-2' : ''}
         `}

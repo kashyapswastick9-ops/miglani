@@ -16,7 +16,7 @@ function App() {
   }, [phase])
 
   return (
-    <div className="relative min-h-dvh bg-gradient-to-br from-blue-50 via-indigo-50/60 to-purple-50/40">
+    <div className="relative min-h-dvh bg-gradient-to-br from-pink-50 via-rose-50/60 to-fuchsia-50/40">
       {/* Landing page — visible until transition completes */}
       {phase !== 'apology' && (
         <LandingPage
